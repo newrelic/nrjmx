@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
 
+### 🛡️ Security notices
+- Upgrade Go from 1.26.6 to 1.27.5 in gojmx and the build images
+- Bump golang.org/x/crypto from 0.52.0 to 0.56.0 in /gojmx (CVE-2026-56854, CVE-2026-56855, CVE-2026-78662)
+- Bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /gojmx (CVE-2026-116591)
+- Bump go.opentelemetry.io/otel/sdk and otel/trace from 1.43.0 to 1.47.0 in /gojmx (CVE-2026-128085, CVE-2026-81870)
+- Bump github.com/moby/sys/user from 0.4.1 to 0.5.1 in /gojmx (CVE-2026-135844)
+
 ## v2.16.0 - 2026-11-04
 
 ### 🐞 Bug fixes
