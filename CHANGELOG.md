@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
 
+### 🛡️ Security notices
+- Bump org.apache.thrift:libthrift from 0.24.0 to 0.25.0 in pom.xml and pom-fips.xml (CVE-2026-61373, CVE-2026-61374, CVE-2026-66055, CVE-2026-82458, CVE-2026-94639, CVE-2026-94651, CVE-2026-94657)
+- Bump github.com/apache/thrift from 0.24.0 to 0.25.0 in /gojmx and the thrift compiler in commons/Dockerfile to keep all three versions aligned
+- Bump org.apache.commons:commons-lang3 from 3.12.0 to 3.18.0 in pom-fips.xml (CVE-2025-48924)
+
 ## v2.16.0 - 2026-11-04
 
 ### 🐞 Bug fixes
