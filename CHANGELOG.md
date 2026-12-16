@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
 
+## v2.17.0 - 2026-12-16
+
 ### 🛡️ Security notices
 - Bump org.apache.thrift:libthrift from 0.24.0 to 0.25.0 in pom.xml and pom-fips.xml, github.com/apache/thrift to v0.25.0 in gojmx, and the Thrift code generator image version in commons/Dockerfile.
 - Bump commons-lang3 from 3.12.0 to 3.18.0 in pom-fips.xml to align with pom.xml (CVE-2025-48924)
